@@ -1,0 +1,9 @@
+# Ignore database files
+*.db
+
+# Ignore test screenshots
+*.jpg
+*.png
+
+# Ignore Python cache
+__pycache__/
